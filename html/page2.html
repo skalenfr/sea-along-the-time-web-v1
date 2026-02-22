@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Page 2</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/generalstiles.css">
+    <link rel="stylesheet" href="../css/pagestyles.css">
+</head>
+
+<body class="fondo-inicio2">
+    <!-- IMAGEN FLECHA -->
+    <a href="page3.html" class="flecha-drc">
+        <img src="../images/arrow.png" alt="Ir a page 3">
+    </a>
+    <a href="page1.html" class="flecha-izq">
+        <img src="../images/arrow.png" alt="Ir a page 1">
+    </a>
+    <!-- TITULO SUPERIOR -->
+<header class="titulo-superior">
+    <h1>Período Paleozoico</h1>
+</header>
+
+    <main class="page-container">
+
+        <!-- CONTENIDO CENTRAL -->
+        <section class="contenido">
+
+            <div class="bloque activo" id="inicio">
+                <h2>Fauna y ecosistemas</h2>
+                <p>Durante el Era Paleozoica, la vida se diversificó enormemente. En los océanos dominaban trilobites, braquiópodos y peces primitivos, mientras que hacia el final del período surgieron plantas y los primeros animales terrestres, como insectos y anfibios, por ejemplo el anomalicaris. Los ecosistemas eran complejos, con cadenas tróficas más desarrolladas y hábitats variados: arrecifes marinos, costas pantanosas y bosques primitivos.</p>
+            </div>
+
+            <div class="bloque" id="page">
+                <h2>Eventos clave</h2>
+                <p>Eventos clave del Era Paleozoica: la Explosión Cámbrica, que permitió la rápida aparición de la mayoría de los grupos animales modernos; la colonización de la tierra por plantas y animales, incluyendo los primeros anfibios e insectos; la formación de bosques primitivos y arrecifes marinos que enriquecieron los ecosistemas; y finalmente la Extinción masiva del Pérmico, que acabó con cerca del 90 % de las especies, redefiniendo la vida en la Tierra y preparando el camino para la era siguiente.</p>
+            </div>
+
+            <div class="bloque" id="info">
+                <h2>Dinámica ecológica</h2>
+                <p>Dinámica ecológica del Era Paleozoica: los océanos albergaban cadenas tróficas más complejas, con depredadores como peces primitivos y artrópodos cazando presas más pequeñas. En tierra, los primeros bosques y humedales ofrecían refugio y alimento a insectos y anfibios, mientras la interacción entre organismos y ambientes permitía la diversificación de nichos ecológicos y la consolidación de ecosistemas más estructurados que sentarían la base para la vida mesozoica.</p>
+            </div>
+
+        </section>
+
+        <!-- CONTROLES -->
+        <section class="controles">
+
+            <div class="opciones">
+                <button data-target="inicio" data-bg="fondo-inicio2">Fauna y ecosistemas</button>
+                <button data-target="page" data-bg="fondo-ec2">Eventos clave</button>
+                <button data-target="info" data-bg="fondo-info2">Dinámica ecológica</button>
+            </div>
+
+            <a href="principal.html" class="menu-btn">menu</a>
+
+        </section>
+
+    </main>
+
+<script>
+const botones = document.querySelectorAll('.opciones button');
+const bloques = document.querySelectorAll('.bloque');
+const body = document.body;
+
+botones.forEach(btn => {
+    btn.addEventListener('click', () => {
+
+        // Cambiar contenido
+        bloques.forEach(b => b.classList.remove('activo'));
+        document.getElementById(btn.dataset.target).classList.add('activo');
+
+        // Cambiar fondo
+        body.className = btn.dataset.bg;
+    });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,219 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    transition: background-image 0.6s ease;
+}
+/* ================= images page1 ================= */
+.fondo-inicio1 {
+    background-image: url("../images/Precambrico.jpg");
+}
+
+.fondo-ec1 {
+    background-image: url("../images/precam2.jpg");
+}
+
+.fondo-info1 {
+    background-image: url("../images/precam3.jpg");
+}
+.fondo-inicio2 {
+    background-image: url("../images/anomalicaris.jpg");
+}
+/* ================= images page2 ================= */
+.fondo-ec2 {
+    background-image: url("../images/Era-Paleozoica.jpg");
+}
+
+.fondo-info2 {
+    background-image: url("../images/ecopaleoz.png");
+}
+/* ================= images page3 ================= */
+.fondo-inicio3 {
+    background-image: url("../images/mezosoico1.jpg");
+}
+
+.fondo-ec3 {
+    background-image: url("../images/mezosoico2.jpg");
+}
+
+.fondo-info3 {
+    background-image: url("../images/mesosoico3.avif");
+}
+/* ================= images page4 ================= */
+.fondo-inicio4 {
+    background-image: url("../images/cenozoico2.jpg");
+}
+
+.fondo-ec4 {
+    background-image: url("../images/orcas.jpg");
+}
+
+.fondo-info4 {
+    background-image: url("../images/cenozoico3.webp");
+}
+
+/* ================= TÍTULO SUPERIOR ================= */
+
+.titulo-superior {
+    position: relative; /* o simplemente eliminar position */
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(10px);
+
+    padding: 18px 40px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.titulo-superior h1 {
+    font-size: 26px;
+    font-weight: normal;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .titulo-superior h1 {
+        font-size: 20px;
+    }
+}
+/* ---------------- CONTENEDOR ---------------- */
+
+.page-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* ---------------- CONTENIDO CENTRAL ---------------- */
+
+.contenido {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.bloque {
+    position: absolute;
+    max-width: 620px;
+
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(12px);
+
+    padding: 35px;
+    border-radius: 18px;
+
+    color: white;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+}
+
+.bloque.activo {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.bloque h2 {
+    margin-bottom: 10px;
+}
+
+/* ---------------- CONTROLES ---------------- */
+
+.controles {
+    padding-bottom: 30px;
+    text-align: center;
+}
+
+.opciones {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 20px;
+}
+
+.opciones button {
+    padding: 14px 45px;
+    background: rgba(0, 0, 0, 0.35);
+    border-radius: 30px;
+
+    border: none;
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+
+    opacity: 1;
+    transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.opciones button:hover {
+    background: rgba(83, 149, 235, 0.95);
+    transform: scale(1.05);
+}
+
+/* ---------------- BOTÓN MENU ---------------- */
+
+.menu-btn {
+    display: flex;
+    justify-content: center;
+    padding: 14px 45px;
+    background: rgba(0, 0, 0, 0.35);
+    
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    
+}
+
+
+/* ---------------- FLECHA IMAGEN ---------------- */
+.flecha-izq {
+    position: fixed;
+    left: 0px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+
+    background: none;
+    border: none;
+}
+
+.flecha-izq img {
+    width: 70px;
+    cursor: pointer;
+
+    transition: transform 0.3s ease;
+}
+
+.flecha-izq img:hover {
+    transform:  scale(1.1);
+}
+/* ---------------- FLECHA DERECHA ---------------- */
+.flecha-drc {
+    position: fixed;
+    right: 0px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+
+    background: none;
+    border: none;
+}
+
+.flecha-drc img {
+    width: 70px;
+    cursor: pointer;
+
+    /* Voltear imagen */
+    transform: scaleX(-1);
+
+    transition: transform 0.3s ease;
+}
+
+.flecha-drc img:hover {
+    transform: scaleX(-1) scale(1.1);
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Page 3</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/generalstiles.css">
+    <link rel="stylesheet" href="../css/pagestyles.css">
+</head>
+
+<body class="fondo-inicio3">
+    <!-- IMAGEN FLECHA -->
+    <a href="page4.html" class="flecha-drc">
+        <img src="../images/arrow.png" alt="Ir a page 4">
+    </a>
+    <a href="page2.html" class="flecha-izq">
+        <img src="../images/arrow.png" alt="Ir a page 2">
+    </a>
+    <!-- TITULO SUPERIOR -->
+<header class="titulo-superior">
+    <h1>Período Mezosoico</h1>
+</header>
+
+    <main class="page-container">
+
+        <!-- CONTENIDO CENTRAL -->
+        <section class="contenido">
+
+            <div class="bloque activo" id="inicio">
+                <h2>Fauna y ecosistemas</h2>
+                <p>Durante el Período Mesozoico, los océanos estaban llenos de reptiles marinos como ictiosaurios, plesiosaurios y mosasaurios, mientras que los invertebrados dominaban con ammonites, belemnites y rudistas. Los mares cálidos y poco profundos permitieron la formación de arrecifes extensos, que servían de refugio y zona de alimentación para muchas especies. Los ecosistemas eran variados, desde mares abiertos llenos de depredadores hasta lagunas costeras con gran concentración de organismos filtradores y herbívoros marinos.</p>
+            </div>
+
+           <div class="bloque" id="page">
+                <h2>Eventos clave</h2>
+                <p>Durante el Período Mesozoico, los océanos se transformaron drásticamente. La separación de Pangea creó mares más amplios y variados, lo que permitió la diversificación de reptiles marinos como ictiosaurios, plesiosaurios y mosasaurios, así como de invertebrados marinos como ammonites y rudistas. Los arrecifes se expandieron, proporcionando refugio y alimento, mientras que los depredadores marinos dominaban las cadenas tróficas. El Mesozoico culminó con la extinción masiva del Cretácico-Terciario, que eliminó gran parte de los reptiles marinos y de muchas especies invertebradas, redefiniendo la vida oceánica para la era cenozoica.</p>
+            </div>
+
+            <div class="bloque" id="info">
+                <h2>Dinámica ecológica</h2>
+                <p>La dinámica ecológica marina del Mesozoico estaba dominada por depredadores tope como mosasaurios, plesiosaurios e ictiosaurios, que cazaban peces y otros reptiles marinos. Los invertebrados filtradores y herbívoros, como ammonites y rudistas, eran la base de la cadena trófica. Los arrecifes y lagunas ofrecían refugio y zonas de alimentación, permitiendo la diversificación de nichos y una competencia intensa entre especies. En conjunto, los ecosistemas marinos eran complejos y dinámicos, con interacción constante entre depredación, competencia y colonización de nuevos hábitats.</p>
+            </div>
+
+        </section>
+
+        <!-- CONTROLES -->
+        <section class="controles">
+
+            <div class="opciones">
+                <button data-target="inicio" data-bg="fondo-inicio3">Fauna y ecosistemas</button>
+                <button data-target="page" data-bg="fondo-ec3">Eventos clave</button>
+                <button data-target="info" data-bg="fondo-info3">Dinámica ecológica</button>
+            </div>
+
+            <a href="principal.html" class="menu-btn">menu</a>
+
+        </section>
+
+    </main>
+
+<script>
+const botones = document.querySelectorAll('.opciones button');
+const bloques = document.querySelectorAll('.bloque');
+const body = document.body;
+
+botones.forEach(btn => {
+    btn.addEventListener('click', () => {
+
+        // Cambiar contenido
+        bloques.forEach(b => b.classList.remove('activo'));
+        document.getElementById(btn.dataset.target).classList.add('activo');
+
+        // Cambiar fondo
+        body.className = btn.dataset.bg;
+    });
+});
+</script>
+
+</body>
+</html>

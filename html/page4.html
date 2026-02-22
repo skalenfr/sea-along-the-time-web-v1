@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Page 4</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/generalstiles.css">
+    <link rel="stylesheet" href="../css/pagestyles.css">
+</head>
+
+<body class="fondo-inicio4">
+    <!-- IMAGEN FLECHA -->
+    <a href="page3.html" class="flecha-izq">
+        <img src="../images/arrow.png" alt="Ir a page 3">
+    </a>
+    <!-- TITULO SUPERIOR -->
+<header class="titulo-superior">
+    <h1>Período cenozoico</h1>
+</header>
+
+    <main class="page-container">
+
+        <!-- CONTENIDO CENTRAL -->
+        <section class="contenido">
+
+            <div class="bloque activo" id="inicio">
+                <h2>Fauna y ecosistemas</h2>
+                <p>Durante el Era Cenozoica, los océanos vieron la expansión de mamíferos marinos como ballenas, delfines y focas, mientras que los peces cartilaginosos, tiburones y cefalópodos continuaron diversificándose. Los arrecifes de coral se consolidaron como ecosistemas clave, albergando gran biodiversidad, y las costas y plataformas continentales se llenaron de organismos filtradores e invertebrados que sustentaban complejas cadenas tróficas.</p>
+            </div>
+
+            <div class="bloque" id="page">
+                <h2>Eventos clave</h2>
+                <p>En el Cenozoico, los océanos se transformaron con el enfriamiento global y la formación de corrientes oceánicas modernas, lo que favoreció la expansión de los mamíferos marinos y la diversificación de tiburones y peces óseos. Los arrecifes de coral se desarrollaron en muchas regiones, consolidando hábitats ricos. Cambios climáticos y geográficos continuos moldearon los ecosistemas marinos, permitiendo la aparición de las especies que hoy dominan los océanos.</p>
+            </div>
+
+            <div class="bloque" id="info">
+                <h2>Dinámica ecológica</h2>
+                <p>La dinámica ecológica marina del Cenozoico se caracteriza por cadenas tróficas sofisticadas, donde grandes depredadores como tiburones y orcas cazan peces y mamíferos marinos, mientras que los filtros como krill y pequeños invertebrados sustentan a ballenas y aves marinas. Los arrecifes de coral y las zonas costeras ofrecían refugio y alimento, promoviendo interacciones complejas entre especies y la diversificación de nichos ecológicos modernos.</p>
+            </div>
+
+        </section>
+
+        <!-- CONTROLES -->
+        <section class="controles">
+
+            <div class="opciones">
+                <button data-target="inicio" data-bg="fondo-inicio4">Fauna y ecosistemas</button>
+                <button data-target="page" data-bg="fondo-ec4">Eventos clave</button>
+                <button data-target="info" data-bg="fondo-info4">Dinámica ecológica</button>
+            </div>
+
+            <a href="principal.html" class="menu-btn">menu</a>
+
+        </section>
+
+    </main>
+
+<script>
+const botones = document.querySelectorAll('.opciones button');
+const bloques = document.querySelectorAll('.bloque');
+const body = document.body;
+
+botones.forEach(btn => {
+    btn.addEventListener('click', () => {
+
+        // Cambiar contenido
+        bloques.forEach(b => b.classList.remove('activo'));
+        document.getElementById(btn.dataset.target).classList.add('activo');
+
+        // Cambiar fondo
+        body.className = btn.dataset.bg;
+    });
+});
+</script>
+
+</body>
+</html>

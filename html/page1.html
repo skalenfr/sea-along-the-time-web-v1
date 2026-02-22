@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Page 1</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/generalstiles.css">
+    <link rel="stylesheet" href="../css/pagestyles.css">
+</head>
+
+<body class="fondo-inicio1">
+    <!-- IMAGEN FLECHA -->
+    <a href="page2.html" class="flecha-drc">
+        <img src="../images/arrow.png" alt="Ir a page 2">
+    </a>
+    <!-- TITULO SUPERIOR -->
+<header class="titulo-superior">
+    <h1>Período Precambrico</h1>
+</header>
+
+    <main class="page-container">
+
+        <!-- CONTENIDO CENTRAL -->
+        <section class="contenido">
+
+            <div class="bloque activo" id="inicio">
+                <h2>Fauna y ecosistemas</h2>
+                <p>En el Período Precámbrico, la vida era casi toda marina y microscópica, dominada por bacterias y cianobacterias que formaban estromatolitos y producían oxígeno. Al final aparecieron los primeros organismos multicelulares simples (fauna ediacárica), sin esqueletos ni depredadores, en ecosistemas muy básicos basados en la fotosíntesis.</p>
+            </div>
+
+            <div class="bloque" id="page">
+                <h2>Eventos clave</h2>
+                <p>Eventos clave del Período Precámbrico: aparición de la vida unicelular, inicio de la fotosíntesis por cianobacterias, Gran Oxidación de la atmósfera y surgimiento de los primeros organismos multicelulares hacia el final del período.</p>
+            </div>
+
+            <div class="bloque" id="info">
+                <h2>Dinámica ecológica</h2>
+                <p>ecosistemas muy simples, dominados por microorganismos; la energía fluía principalmente desde la fotosíntesis hacia organismos que absorbían nutrientes, sin depredación activa ni cadenas tróficas complejas.</p>
+            </div>
+
+        </section>
+
+        <!-- CONTROLES -->
+        <section class="controles">
+
+            <div class="opciones">
+                <button data-target="inicio" data-bg="fondo-inicio1">Fauna y ecosistemas</button>
+                <button data-target="page" data-bg="fondo-ec1">Eventos clave</button>
+                <button data-target="info" data-bg="fondo-info1">Dinámica ecológica</button>
+            </div>
+
+            <a href="principal.html" class="menu-btn">menu</a>
+
+        </section>
+
+    </main>
+
+<script>
+const botones = document.querySelectorAll('.opciones button');
+const bloques = document.querySelectorAll('.bloque');
+const body = document.body;
+
+botones.forEach(btn => {
+    btn.addEventListener('click', () => {
+
+        // Cambiar contenido
+        bloques.forEach(b => b.classList.remove('activo'));
+        document.getElementById(btn.dataset.target).classList.add('activo');
+
+        // Cambiar fondo
+        body.className = btn.dataset.bg;
+    });
+});
+</script>
+
+</body>
+</html>
