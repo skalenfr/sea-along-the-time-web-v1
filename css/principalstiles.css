@@ -59,7 +59,7 @@ body {
     background-color: rgb(130, 169, 211);
     transform: scale(1.05);
 }
-/* ---------------- TITULO EXTRAS ---------------- */
+/* ---------------- TITULO EXTRA ---------------- */
 
 .extras_titulo {
     background-color: rgb(54, 119, 160);
@@ -109,7 +109,6 @@ body {
         transform 0.3s ease;
 }
 
-/* Hover desktop */
 .preview_item:hover {
     flex: 3 1 50%;
     transform: translateY(-8px);
@@ -201,7 +200,7 @@ body {
     }
 
 }
-/* ---------------- FOOTER ---------------- */
+/* ---------------- FOOTER(upper)---------------- */
 
 .menu {
     display: flex;
